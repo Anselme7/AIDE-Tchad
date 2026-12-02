@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3 { @apply font-display font-bold leading-tight; text-wrap: balance; }
+  [lang='ar'] h1, [lang='ar'] h2, [lang='ar'] h3 { @apply leading-snug font-extrabold; }
+  [lang='ar'] * { letter-spacing: 0 !important; }
+  :focus-visible { outline: 3px solid #4a2c9e; outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-wrap px-4; }
+  .btn { @apply inline-flex items-center gap-2 whitespace-nowrap rounded-[10px] border-[1.5px] border-transparent bg-brand px-5 py-[11px] text-[.95rem] font-semibold text-white hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-55; }
+  .btn-line { @apply bg-transparent text-brand border-brand; }
+  .btn-light { @apply bg-white text-brand-dark; }
+  .btn-ghost { @apply bg-transparent text-white border-white/60; }
+  .eyebrow { @apply text-[.8rem] font-semibold uppercase tracking-[.12em] text-leaf; }
+  .card { @apply rounded-2xl border border-paper-line bg-white p-5; }
+  .fld { @apply grid min-w-0 gap-1.5; }
+  .fld label { @apply text-sm font-semibold; }
+  .fld input, .fld select, .fld textarea { @apply min-h-[46px] w-full rounded-[10px] border-[1.5px] border-paper-line bg-paper px-3 py-[11px] text-base text-ink; }
+  .fld textarea { @apply min-h-[130px] resize-y; }
+  .fld input:focus, .fld select:focus, .fld textarea:focus { @apply border-brand; }
+  .prose-site { @apply max-w-[68ch] leading-relaxed; }
+  .prose-site p { @apply my-4; }
+  .prose-site h2 { @apply mt-8 mb-2 text-2xl; }
+  .prose-site h3 { @apply mt-6 mb-2 text-xl; }
+  .prose-site ul { @apply list-disc ps-6 my-4; }
+  .prose-site ol { @apply list-decimal ps-6 my-4; }
+  .prose-site a { @apply text-brand underline; }
+  .prose-site img { @apply my-4 h-auto max-w-full rounded-xl; }
+}
+
+[dir='rtl'] .flip { transform: scaleX(-1); }

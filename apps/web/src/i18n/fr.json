@@ -1,0 +1,294 @@
+{
+  "htmlLang": "fr",
+  "skip": "Aller au contenu",
+  "org": "Action Intégrée pour le Développement et l'Espérance",
+  "ngo": "ONG · Sarh, Tchad",
+  "seat": "Sarh, quartier Tatala I, Tchad",
+  "menu": "Menu",
+  "langLabel": "Langue",
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "mission": "Notre mission et nos valeurs",
+    "domains": "Nos domaines d'intervention",
+    "projects": "Nos projets",
+    "news": "Nos actualités",
+    "partners": "Nos partenaires",
+    "publications": "Nos publications et rapports",
+    "donate": "Faire un don",
+    "partner": "Devenir partenaire",
+    "contact": "Contact"
+  },
+  "navS": {
+    "about": "À propos",
+    "mission": "Mission",
+    "domains": "Domaines",
+    "projects": "Projets",
+    "news": "Actualités",
+    "partners": "Partenaires",
+    "publications": "Publications",
+    "contact": "Contact"
+  },
+  "dom": {
+    "health": [
+      "Santé et nutrition",
+      "Améliorer l'accès aux soins et à une alimentation adaptée, en particulier pour les enfants et les familles vulnérables."
+    ],
+    "education": [
+      "Éducation",
+      "Favoriser l'accès à une éducation de qualité et soutenir les apprentissages des enfants et des jeunes."
+    ],
+    "water": [
+      "Eau, hygiène et assainissement",
+      "Faciliter l'accès à l'eau potable et promouvoir de bonnes pratiques d'hygiène et d'assainissement."
+    ],
+    "food": [
+      "Sécurité alimentaire",
+      "Aider les ménages à produire, conserver et se procurer une nourriture suffisante tout au long de l'année."
+    ],
+    "protection": [
+      "Protection et cohésion sociale",
+      "Protéger les personnes vulnérables et renforcer le vivre-ensemble au sein des communautés."
+    ]
+  },
+  "home": {
+    "lead": "ONG basée à Sarh, AIDE-Tchad accompagne les communautés dans cinq domaines : santé et nutrition, éducation, eau et assainissement, sécurité alimentaire, protection et cohésion sociale.",
+    "domTitle": "Cinq domaines d'intervention",
+    "domIntro": "Des besoins qui se répondent les uns aux autres, abordés ensemble.",
+    "appEy": "Notre approche",
+    "appTitle": "Une action intégrée",
+    "pillars": [
+      [
+        "Intégrée",
+        "Santé, éducation, eau, alimentation et protection sont pensées ensemble pour répondre aux besoins réels des communautés."
+      ],
+      [
+        "Pour le développement",
+        "Chaque projet a des objectifs, une période, des partenaires et des indicateurs de résultats."
+      ],
+      [
+        "Espérance",
+        "Offrir aux familles et aux enfants des perspectives concrètes et durables."
+      ]
+    ],
+    "proofTitle": "Des résultats vérifiés avant d'être publiés",
+    "proofText": "Les indicateurs d'impact, les résultats des projets et les chiffres sur les dons sont publiés uniquement après validation par la direction, sous forme agrégée. Les données personnelles des bénéficiaires ne sont jamais exposées.",
+    "pendTitle": "Indicateurs d'impact",
+    "pendText": "Les premiers indicateurs apparaîtront ici dès qu'ils auront été validés.",
+    "soonProj": "Projets prioritaires",
+    "soonProjT": "Les premières fiches projets seront publiées ici après validation.",
+    "soonNews": "Dernières actualités",
+    "soonNewsT": "Les premiers articles seront publiés ici.",
+    "seeAll": "Tout voir",
+    "ctaTitle": "Agir avec AIDE-Tchad",
+    "ctaText": "Un don, un partenariat ou un simple message : chaque contribution aide à soutenir les communautés.",
+    "c1": "Découvrir nos domaines"
+  },
+  "about": {
+    "p1": "AIDE-Tchad, pour Action Intégrée pour le Développement et l'Espérance, est une organisation non gouvernementale dont le siège est à Sarh, quartier Tatala I, au Tchad.",
+    "p2": "Elle intervient dans cinq domaines complémentaires : santé et nutrition, éducation, eau, hygiène et assainissement, sécurité alimentaire, protection et cohésion sociale.",
+    "facts": [
+      [
+        "Nom officiel",
+        "AIDE-Tchad : Action Intégrée pour le Développement et l'Espérance"
+      ],
+      [
+        "Statut",
+        "Organisation non gouvernementale (ONG)"
+      ],
+      [
+        "Siège",
+        "Sarh, quartier Tatala I, Tchad"
+      ],
+      [
+        "Interventions",
+        "5 domaines d'intervention"
+      ],
+      [
+        "Langues du site",
+        "Français · English · العربية"
+      ]
+    ],
+    "note": "Les informations institutionnelles, les fonctions des responsables et les documents juridiques seront publiés après validation par la direction."
+  },
+  "mission": {
+    "intro": "Ce que fait AIDE-Tchad, où elle veut aller et ce qui guide son travail.",
+    "mT": "Notre mission",
+    "m": "Contribuer au développement des communautés tchadiennes par une action intégrée, qui répond ensemble aux besoins de santé, d'éducation, d'eau, d'alimentation et de protection.",
+    "vT": "Notre vision",
+    "v": "Être une organisation de référence : présenter ses interventions, mobiliser des ressources, nouer des partenariats et démontrer son impact auprès des communautés.",
+    "valT": "Nos valeurs",
+    "vals": [
+      [
+        "Transparence",
+        "Des activités, des résultats et des contributions financières présentés de façon claire et vérifiée."
+      ],
+      [
+        "Fiabilité",
+        "Des engagements tenus et une gestion rigoureuse des projets et des fonds."
+      ],
+      [
+        "Partenariat",
+        "Un travail commun avec les communautés, les institutions et les bailleurs."
+      ],
+      [
+        "Respect des personnes",
+        "Les données personnelles des bénéficiaires sont protégées et ne sont jamais exposées."
+      ]
+    ],
+    "note": "Texte provisoire, en attente de validation par la direction."
+  },
+  "domainsIntro": "Cinq domaines complémentaires, au service des communautés.",
+  "projects": {
+    "intro": "Les projets d'AIDE-Tchad, classés par statut. Chaque fiche présente le domaine, le lieu, la période et les résultats validés.",
+    "eT": "Aucun projet publié pour le moment.",
+    "eP": "Les fiches projets apparaîtront ici après validation par les responsables.",
+    "stT": "Statuts",
+    "st": [
+      "En préparation",
+      "En cours",
+      "Terminé",
+      "Suspendu"
+    ],
+    "fT": "Contenu d'une fiche projet",
+    "f": [
+      "Référence",
+      "Domaine",
+      "Localisation",
+      "Objectifs",
+      "Période",
+      "Partenaires",
+      "Bénéficiaires",
+      "Résultats",
+      "Indicateurs"
+    ]
+  },
+  "news": {
+    "intro": "Suivez les activités, les annonces et les résultats d'AIDE-Tchad.",
+    "eT": "Aucune actualité publiée pour le moment.",
+    "eP": "Les articles apparaîtront ici dès leur publication."
+  },
+  "partners": {
+    "intro": "AIDE-Tchad travaille avec des partenaires institutionnels, techniques et financiers pour mener ses projets.",
+    "eT": "Aucun partenaire affiché pour le moment.",
+    "eP": "Les logos seront ajoutés avec l'accord de chaque partenaire.",
+    "cta": "Vous souhaitez collaborer avec nous ?"
+  },
+  "publications": {
+    "intro": "Rapports d'activité, notes et documents de référence à télécharger.",
+    "eT": "Aucun document publié pour le moment.",
+    "eP": "Les rapports et publications seront disponibles ici après validation par la direction."
+  },
+  "f": {
+    "name": "Nom complet",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone (facultatif)",
+    "org": "Organisation (facultatif)",
+    "subject": "Objet",
+    "message": "Message",
+    "consent": "J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la politique de confidentialité.",
+    "preview": "Aperçu du site : l'envoi des formulaires sera activé avec le serveur. Aucune donnée n'est transmise pour le moment.",
+    "sent": "Formulaire valide. Aucune donnée n'a été envoyée (mode aperçu).",
+    "copy": "Copier",
+    "copied": "Copié"
+  },
+  "contact": {
+    "intro": "Une question, une proposition ou une demande de collaboration ? Écrivez-nous.",
+    "send": "Envoyer le message",
+    "infoT": "Coordonnées",
+    "addr": "Adresse",
+    "mail": "Courriel",
+    "mailNote": "Adresse principale, sous réserve de sa création effective.",
+    "fT": "Écrivez-nous"
+  },
+  "donate": {
+    "intro": "Soutenez les actions d'AIDE-Tchad. Deux façons de contribuer : déclarer un don déjà effectué, ou payer en ligne dès que le service sera ouvert.",
+    "tab": [
+      "Déclarer un don",
+      "Payer en ligne"
+    ],
+    "donor": "Nom du donateur (facultatif)",
+    "anon": "Don anonyme",
+    "contact": "Adresse e-mail ou téléphone (facultatif)",
+    "amount": "Montant",
+    "cur": "Devise",
+    "method": "Moyen de paiement",
+    "methods": [
+      "Virement bancaire",
+      "Dépôt",
+      "Transfert mobile",
+      "Autre"
+    ],
+    "date": "Date du don",
+    "ref": "Référence de transaction",
+    "proj": "Projet soutenu",
+    "projDef": "Là où le besoin est le plus grand",
+    "proof": "Justificatif (facultatif)",
+    "send": "Déclarer mon don",
+    "how": "Comment ça se passe",
+    "how1": "Votre don est enregistré avec le statut « en attente de vérification ».",
+    "how2": "Le responsable financier vérifie sa réception, puis le confirme.",
+    "how3": "Seules des données agrégées et validées par la direction sont publiées.",
+    "bank": "Les coordonnées bancaires et numéros de transfert seront indiqués ici après validation par la direction.",
+    "onT": "Paiement en ligne",
+    "soon": "Bientôt disponible",
+    "onP": "Mobile Money, cartes Visa et Mastercard, virement : les moyens proposés dépendront du prestataire retenu. Les numéros de carte ne seront jamais stockés par le site : le paiement se fera sur la page sécurisée du prestataire.",
+    "onB": "Payer en ligne"
+  },
+  "partner": {
+    "intro": "Vous représentez une organisation, une institution ou une entreprise ? Présentez-nous votre intérêt à collaborer.",
+    "org": "Nom de l'organisation",
+    "contact": "Personne à contacter",
+    "type": "Type d'organisation",
+    "types": [
+      "ONG",
+      "Institution publique",
+      "Entreprise",
+      "Bailleur de fonds",
+      "Autre"
+    ],
+    "interest": "Domaine d'intérêt",
+    "other": "Autre",
+    "msg": "Comment souhaitez-vous collaborer ?",
+    "send": "Envoyer la demande",
+    "sideT": "Avec qui travaillons-nous ?",
+    "side": [
+      "Organisations non gouvernementales",
+      "Institutions publiques et collectivités",
+      "Entreprises et fondations",
+      "Bailleurs de fonds"
+    ]
+  },
+  "foot": {
+    "nav": "Navigation",
+    "contact": "Contact",
+    "share": "Partager",
+    "rights": "© 2026 AIDE-Tchad. Tous droits réservés.",
+    "wa": "WhatsApp",
+    "fb": "Facebook",
+    "li": "LinkedIn",
+    "tag": "ONG basée à Sarh, au service des communautés tchadiennes."
+  },
+  "fallback": "Cette page n'est pas encore traduite : la version française est affichée.",
+  "readMore": "Lire la suite",
+  "back": "Retour",
+  "published": "Publié le",
+  "period": "Période",
+  "location": "Localisation",
+  "budget": "Budget",
+  "objectives": "Objectifs",
+  "results": "Résultats",
+  "indicators": "Indicateurs",
+  "download": "Télécharger",
+  "all": "Tous",
+  "waLabel": "WhatsApp",
+  "waCta": "Nous écrire sur WhatsApp",
+  "sending": "Envoi…",
+  "errorSend": "L'envoi a échoué. Réessayez ou écrivez-nous sur WhatsApp.",
+  "okContact": "Merci, votre message a été enregistré. Un accusé de réception vous a été envoyé par e-mail.",
+  "okDonate": "Merci. Votre don a été enregistré, en attente de vérification.",
+  "okPartner": "Merci, votre demande a été enregistrée.",
+  "payUnavailable": "Le paiement en ligne n'est pas encore disponible.",
+  "domainLabel": "Domaine d'intervention",
+  "currentPage": "Page actuelle"
+}

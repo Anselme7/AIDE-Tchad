@@ -1,0 +1,294 @@
+{
+  "htmlLang": "en",
+  "skip": "Skip to content",
+  "org": "Integrated Action for Development and Hope",
+  "ngo": "NGO · Sarh, Chad",
+  "seat": "Sarh, Tatala I district, Chad",
+  "menu": "Menu",
+  "langLabel": "Language",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "mission": "Our mission and values",
+    "domains": "Our areas of work",
+    "projects": "Our projects",
+    "news": "News",
+    "partners": "Our partners",
+    "publications": "Publications and reports",
+    "donate": "Donate",
+    "partner": "Become a partner",
+    "contact": "Contact"
+  },
+  "navS": {
+    "about": "About",
+    "mission": "Mission",
+    "domains": "Areas",
+    "projects": "Projects",
+    "news": "News",
+    "partners": "Partners",
+    "publications": "Publications",
+    "contact": "Contact"
+  },
+  "dom": {
+    "health": [
+      "Health and nutrition",
+      "Improve access to care and suitable food, especially for children and vulnerable families."
+    ],
+    "education": [
+      "Education",
+      "Promote access to quality education and support the learning of children and young people."
+    ],
+    "water": [
+      "Water, hygiene and sanitation",
+      "Make safe drinking water easier to reach and promote good hygiene and sanitation practices."
+    ],
+    "food": [
+      "Food security",
+      "Help households produce, store and obtain enough food throughout the year."
+    ],
+    "protection": [
+      "Protection and social cohesion",
+      "Protect vulnerable people and strengthen living together within communities."
+    ]
+  },
+  "home": {
+    "lead": "Based in Sarh, AIDE-Tchad is an NGO supporting communities in five areas: health and nutrition, education, water and sanitation, food security, and protection and social cohesion.",
+    "domTitle": "Five areas of work",
+    "domIntro": "Needs that depend on one another, addressed together.",
+    "appEy": "Our approach",
+    "appTitle": "Integrated action",
+    "pillars": [
+      [
+        "Integrated",
+        "Health, education, water, food and protection are designed together to meet the real needs of communities."
+      ],
+      [
+        "For development",
+        "Every project has objectives, a timeframe, partners and result indicators."
+      ],
+      [
+        "Hope",
+        "Give families and children concrete, lasting prospects."
+      ]
+    ],
+    "proofTitle": "Results are checked before they are published",
+    "proofText": "Impact indicators, project results and donation figures are published only after approval by management, in aggregated form. Beneficiaries' personal data is never made public.",
+    "pendTitle": "Impact indicators",
+    "pendText": "The first indicators will appear here once they have been validated.",
+    "soonProj": "Priority projects",
+    "soonProjT": "The first project sheets will be published here after validation.",
+    "soonNews": "Latest news",
+    "soonNewsT": "The first articles will be published here.",
+    "seeAll": "See all",
+    "ctaTitle": "Act with AIDE-Tchad",
+    "ctaText": "A donation, a partnership or a simple message: every contribution helps support communities.",
+    "c1": "Discover our areas of work"
+  },
+  "about": {
+    "p1": "AIDE-Tchad, short for Integrated Action for Development and Hope (Action Intégrée pour le Développement et l'Espérance), is a non-governmental organization headquartered in Sarh, Tatala I district, Chad.",
+    "p2": "It works in five complementary areas: health and nutrition, education, water, hygiene and sanitation, food security, and protection and social cohesion.",
+    "facts": [
+      [
+        "Official name",
+        "AIDE-Tchad: Action Intégrée pour le Développement et l'Espérance"
+      ],
+      [
+        "Status",
+        "Non-governmental organization (NGO)"
+      ],
+      [
+        "Headquarters",
+        "Sarh, Tatala I district, Chad"
+      ],
+      [
+        "Work",
+        "5 areas of intervention"
+      ],
+      [
+        "Site languages",
+        "Français · English · العربية"
+      ]
+    ],
+    "note": "Institutional information, the roles of the leadership and legal documents will be published after approval by management."
+  },
+  "mission": {
+    "intro": "What AIDE-Tchad does, where it wants to go and what guides its work.",
+    "mT": "Our mission",
+    "m": "Contribute to the development of Chadian communities through integrated action that responds together to needs in health, education, water, food and protection.",
+    "vT": "Our vision",
+    "v": "To be a reference organization: presenting its work, mobilizing resources, building partnerships and demonstrating its impact for communities.",
+    "valT": "Our values",
+    "vals": [
+      [
+        "Transparency",
+        "Activities, results and financial contributions presented clearly and verified."
+      ],
+      [
+        "Reliability",
+        "Commitments kept, with rigorous management of projects and funds."
+      ],
+      [
+        "Partnership",
+        "Working together with communities, institutions and donors."
+      ],
+      [
+        "Respect for people",
+        "Beneficiaries' personal data is protected and never exposed."
+      ]
+    ],
+    "note": "Provisional text, pending approval by management."
+  },
+  "domainsIntro": "Five complementary areas, in service of communities.",
+  "projects": {
+    "intro": "AIDE-Tchad's projects, sorted by status. Each sheet shows the area, location, period and validated results.",
+    "eT": "No project published yet.",
+    "eP": "Project sheets will appear here once approved by the people in charge.",
+    "stT": "Statuses",
+    "st": [
+      "In preparation",
+      "Ongoing",
+      "Completed",
+      "Suspended"
+    ],
+    "fT": "What a project sheet contains",
+    "f": [
+      "Reference",
+      "Area",
+      "Location",
+      "Objectives",
+      "Period",
+      "Partners",
+      "Beneficiaries",
+      "Results",
+      "Indicators"
+    ]
+  },
+  "news": {
+    "intro": "Follow the activities, announcements and results of AIDE-Tchad.",
+    "eT": "No news published yet.",
+    "eP": "Articles will appear here as soon as they are published."
+  },
+  "partners": {
+    "intro": "AIDE-Tchad works with institutional, technical and financial partners to carry out its projects.",
+    "eT": "No partner displayed yet.",
+    "eP": "Logos will be added with each partner's agreement.",
+    "cta": "Would you like to work with us?"
+  },
+  "publications": {
+    "intro": "Activity reports, briefs and reference documents to download.",
+    "eT": "No document published yet.",
+    "eP": "Reports and publications will be available here after approval by management."
+  },
+  "f": {
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone (optional)",
+    "org": "Organization (optional)",
+    "subject": "Subject",
+    "message": "Message",
+    "consent": "I agree that my data may be used to handle my request, in line with the privacy policy.",
+    "preview": "Site preview: sending forms will be enabled once the server is connected. No data is transmitted for now.",
+    "sent": "Form is valid. No data was sent (preview mode).",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "contact": {
+    "intro": "A question, a proposal or a request to collaborate? Write to us.",
+    "send": "Send message",
+    "infoT": "Contact details",
+    "addr": "Address",
+    "mail": "Email",
+    "mailNote": "Main address, subject to its actual creation.",
+    "fT": "Write to us"
+  },
+  "donate": {
+    "intro": "Support the work of AIDE-Tchad. There are two ways to contribute: declare a donation you have already made, or pay online once the service opens.",
+    "tab": [
+      "Declare a donation",
+      "Pay online"
+    ],
+    "donor": "Donor name (optional)",
+    "anon": "Anonymous donation",
+    "contact": "Email or phone (optional)",
+    "amount": "Amount",
+    "cur": "Currency",
+    "method": "Payment method",
+    "methods": [
+      "Bank transfer",
+      "Deposit",
+      "Mobile transfer",
+      "Other"
+    ],
+    "date": "Date of donation",
+    "ref": "Transaction reference",
+    "proj": "Project supported",
+    "projDef": "Where the need is greatest",
+    "proof": "Proof of payment (optional)",
+    "send": "Declare my donation",
+    "how": "How it works",
+    "how1": "Your donation is recorded with the status “pending verification”.",
+    "how2": "The finance officer checks that it was received, then confirms it.",
+    "how3": "Only aggregated data approved by management is published.",
+    "bank": "Bank details and transfer numbers will be shown here after approval by management.",
+    "onT": "Online payment",
+    "soon": "Coming soon",
+    "onP": "Mobile Money, Visa and Mastercard cards, bank transfer: the available methods will depend on the selected provider. Card numbers will never be stored by the site: payment will take place on the provider's secure page.",
+    "onB": "Pay online"
+  },
+  "partner": {
+    "intro": "Do you represent an organization, an institution or a company? Tell us how you would like to collaborate.",
+    "org": "Organization name",
+    "contact": "Contact person",
+    "type": "Type of organization",
+    "types": [
+      "NGO",
+      "Public institution",
+      "Company",
+      "Donor",
+      "Other"
+    ],
+    "interest": "Area of interest",
+    "other": "Other",
+    "msg": "How would you like to collaborate?",
+    "send": "Send request",
+    "sideT": "Who do we work with?",
+    "side": [
+      "Non-governmental organizations",
+      "Public institutions and local authorities",
+      "Companies and foundations",
+      "Donors and funders"
+    ]
+  },
+  "foot": {
+    "nav": "Navigation",
+    "contact": "Contact",
+    "share": "Share",
+    "rights": "© 2026 AIDE-Tchad. All rights reserved.",
+    "wa": "WhatsApp",
+    "fb": "Facebook",
+    "li": "LinkedIn",
+    "tag": "NGO based in Sarh, serving Chadian communities."
+  },
+  "fallback": "This page is not translated yet: the French version is shown.",
+  "readMore": "Read more",
+  "back": "Back",
+  "published": "Published on",
+  "period": "Period",
+  "location": "Location",
+  "budget": "Budget",
+  "objectives": "Objectives",
+  "results": "Results",
+  "indicators": "Indicators",
+  "download": "Download",
+  "all": "All",
+  "waLabel": "WhatsApp",
+  "waCta": "Message us on WhatsApp",
+  "sending": "Sending…",
+  "errorSend": "Sending failed. Try again or message us on WhatsApp.",
+  "okContact": "Thank you, your message has been recorded. An acknowledgement was sent to your email.",
+  "okDonate": "Thank you. Your donation has been recorded and is pending verification.",
+  "okPartner": "Thank you, your request has been recorded.",
+  "payUnavailable": "Online payment is not available yet.",
+  "domainLabel": "Area of work",
+  "currentPage": "Current page"
+}
